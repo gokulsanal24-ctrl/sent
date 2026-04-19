@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+server_debug.log
+.gemini/
+.DS_Store
+node_modules/
+*.csv
+!sample_data.csv
